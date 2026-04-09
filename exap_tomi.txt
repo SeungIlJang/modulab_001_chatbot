@@ -1,0 +1,22 @@
+[project]
+name = "001-chatbot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "beautifulsoup4>=4.14.3",
+    "faiss-cpu>=1.13.2",
+    "ipykernel>=7.2.0",
+    "jq>=1.11.0",
+    "langchain>=1.2.10",
+    "langchain-chroma>=1.1.0",
+    "langchain-community>=0.4.1",
+    "langchain-docling>=2.0.0",
+    "langchain-huggingface>=1.2.0",
+    "langchain-ollama>=1.0.1",
+    "langchain-openai>=1.1.9",
+    "langchain-pinecone>=0.2.13",
+    "pypdf>=6.7.0",
+    "python-dotenv>=1.2.1",
+]

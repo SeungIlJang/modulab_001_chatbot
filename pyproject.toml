@@ -1,0 +1,35 @@
+[project]
+name = "001-chatbot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "defusedxml>=0.7.1",
+    "dotenv>=0.9.9",
+    "faiss-cpu>=1.13.2",
+    "gensim>=4.4.0",
+    "gradio>=6.6.0",
+    "huggingface-hub>=0.36.2",
+    "kiwipiepy>=0.22.2",
+    "langchain>=1.2.10",
+    "langchain-chroma>=1.1.0",
+    "langchain-community>=0.4.1",
+    "langchain-core>=1.2.14",
+    "langchain-huggingface>=1.2.0",
+    "langchain-ollama>=1.0.1",
+    "langchain-openai>=1.1.10",
+    "langchain-pinecone>=0.2.13",
+    "langfuse>=3.14.5",
+    "langgraph>=1.0.9",
+    "langgraph-checkpoint-sqlite>=3.0.3",
+    "matplotlib>=3.10.8",
+    "numpy>=1.26,<2.0",
+    "onnxruntime==1.19.2",
+    "pydantic>=2.12.5",
+    "python-dotenv>=1.2.1",
+    "scikit-learn>=1.8.0",
+    "seaborn>=0.13.2",
+    "torch==2.2.2",
+    "transformers==4.50.3",
+]
